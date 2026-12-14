@@ -1,140 +1,202 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="600" viewBox="0 0 1280 600" role="img" aria-labelledby="title desc">
-  <title id="title">Bhuvan0x build constellation</title>
-  <desc id="desc">A dark technical constellation map connecting six projects around Bhuvan's engineering interests: data reliability, game systems, input engineering, creative tools, procedural graphics, and autonomous agents.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="bc-title bc-desc">
+  <title id="bc-title">Bhuvan0x Liquid-Crystal Build Constellation</title>
+  <desc id="bc-desc">Animated liquid glass constellation connecting Bhuvan's eight engineering projects with flowing energy packets orbiting a central rotating crystal BHUVAN0X core.</desc>
   <defs>
+    <clipPath id="bcFrame"><rect width="1280" height="640" rx="28"/></clipPath>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#080B14"/>
-      <stop offset=".55" stop-color="#10172A"/>
-      <stop offset="1" stop-color="#121027"/>
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="52%" stop-color="#0B1124"/>
+      <stop offset="100%" stop-color="#0E0E24"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#A78BFA"/>
-      <stop offset=".55" stop-color="#7775FF"/>
-      <stop offset="1" stop-color="#43D9E6"/>
+    <linearGradient id="cardGlass" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.095"/>
+      <stop offset="50%" stop-color="#94A3B8" stop-opacity="0.035"/>
+      <stop offset="100%" stop-color="#090E1C" stop-opacity="0.34"/>
     </linearGradient>
-    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#A78BFA" stop-opacity=".12"/>
-      <stop offset=".5" stop-color="#A78BFA" stop-opacity=".82"/>
-      <stop offset="1" stop-color="#43D9E6" stop-opacity=".12"/>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.36"/>
+      <stop offset="40%" stop-color="#A78BFA" stop-opacity="0.24"/>
+      <stop offset="80%" stop-color="#5EEAD4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.07"/>
     </linearGradient>
-    <radialGradient id="coreGlow">
-      <stop offset="0" stop-color="#786CFF" stop-opacity=".34"/>
-      <stop offset=".65" stop-color="#4A4BD9" stop-opacity=".12"/>
-      <stop offset="1" stop-color="#10172A" stop-opacity="0"/>
+    <linearGradient id="conduitL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5EEAD4" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#A78BFA" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="conduitR" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#5EEAD4" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+    </linearGradient>
+    <radialGradient id="coreAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.48"/>
+      <stop offset="52%" stop-color="#06B6D4" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0B1124" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#A8B4D0" stroke-opacity=".055" stroke-width="1"/>
+    <radialGradient id="coreLens" cx="34%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24"/>
+      <stop offset="35%" stop-color="#6366F1" stop-opacity="0.24"/>
+      <stop offset="72%" stop-color="#0F172A" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="0.98"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#CBD5E1" stroke-opacity="0.04" stroke-width="1"/>
     </pattern>
     <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="16"/>
+      <feGaussianBlur stdDeviation="4.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <filter id="smallGlow" x="-100%" y="-100%" width="300%" height="300%">
-      <feGaussianBlur stdDeviation="5"/>
+    <filter id="auraBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="28"/>
     </filter>
     <style>
-      .eyebrow{font:700 11px Inter,Segoe UI,Arial,sans-serif;letter-spacing:2.7px;fill:#8290AE}
-      .heading{font:800 27px Inter,Segoe UI,Arial,sans-serif;letter-spacing:-.8px;fill:#F3F5FF}
-      .sub{font:500 12px Inter,Segoe UI,Arial,sans-serif;letter-spacing:1.4px;fill:#8E9BB8}
-      .card{fill:#111A2B;fill-opacity:.94;stroke:#7887A7;stroke-opacity:.23}
-      .cardTitle{font:700 15px Inter,Segoe UI,Arial,sans-serif;letter-spacing:.4px;fill:#F0F3FF}
-      .cardMeta{font:600 10px Inter,Segoe UI,Arial,sans-serif;letter-spacing:1.8px;fill:#8F9FBE}
-      .num{font:700 10px ui-monospace,SFMono-Regular,Consolas,monospace;fill:#45D8DF}
-      .mono{font:600 10px ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:1.4px;fill:#9AA8C5}
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif; }
+      .mono { font-family: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .ringCW { transform-origin: 640px 344px; animation: spinCW 28s linear infinite; }
+      .ringCCW { transform-origin: 640px 344px; animation: spinCCW 20s linear infinite; }
+      @keyframes spinCW { from{transform:rotate(0deg);} to{transform:rotate(360deg);} }
+      @keyframes spinCCW { from{transform:rotate(360deg);} to{transform:rotate(0deg);} }
     </style>
   </defs>
 
-  <rect width="1280" height="600" rx="22" fill="url(#bg)"/>
-  <rect width="1280" height="600" rx="22" fill="url(#grid)"/>
-  <path d="M32 90H1248M32 565H1248" stroke="#8B99B7" stroke-opacity=".14"/>
-  <text x="56" y="48" class="eyebrow">BHUVAN0X / FIELD MAP 001</text>
-  <text x="56" y="78" class="heading">ONE CURIOSITY. MANY DIRECTIONS.</text>
-  <text x="1224" y="51" text-anchor="end" class="eyebrow">IDEAS → SYSTEMS</text>
-  <text x="1224" y="74" text-anchor="end" class="sub">A SNAPSHOT OF THE LAB</text>
+  <g clip-path="url(#bcFrame)">
+    <rect width="1280" height="640" fill="url(#bg)"/>
+    <rect width="1280" height="640" fill="url(#grid)"/>
 
-  <!-- orbital field -->
-  <ellipse cx="640" cy="330" rx="268" ry="208" fill="url(#coreGlow)"/>
-  <circle cx="640" cy="330" r="164" fill="none" stroke="#8C83FF" stroke-opacity=".16" stroke-dasharray="2 9"/>
-  <circle cx="640" cy="330" r="134" fill="none" stroke="#52D8E4" stroke-opacity=".20" stroke-dasharray="4 8"/>
-  <ellipse cx="640" cy="330" rx="226" ry="91" fill="none" stroke="#8B83FF" stroke-opacity=".16" transform="rotate(-28 640 330)"/>
-  <ellipse cx="640" cy="330" rx="226" ry="91" fill="none" stroke="#52D8E4" stroke-opacity=".13" transform="rotate(28 640 330)"/>
+    <!-- Header & Footer Hairlines -->
+    <line x1="36" y1="88" x2="1244" y2="88" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <line x1="36" y1="590" x2="1244" y2="590" stroke="#FFFFFF" stroke-opacity="0.10"/>
 
-  <!-- constellation links -->
-  <g fill="none" stroke="url(#accentLine)" stroke-width="1.6">
-    <path d="M370 159H435Q480 159 510 202L548 244"/>
-    <path d="M370 314H492Q520 314 540 322"/>
-    <path d="M370 469H435Q480 469 510 426L548 388"/>
-    <path d="M910 159H845Q800 159 770 202L732 244"/>
-    <path d="M910 314H788Q760 314 740 322"/>
-    <path d="M910 469H845Q800 469 770 426L732 388"/>
+    <text x="48" y="42" class="mono" font-size="11" font-weight="600" letter-spacing="2.4" fill="#5EEAD4">05. FIELD MAP · BUILD CONSTELLATION</text>
+    <text x="48" y="72" class="sans" font-size="26" font-weight="800" letter-spacing="-0.6" fill="#F8FAFC">One curiosity. Many disciplines.</text>
+    <text x="1232" y="44" text-anchor="end" class="mono" font-size="11" font-weight="600" letter-spacing="2.2" fill="#A78BFA">IDEAS → SYSTEMS</text>
+    <text x="1232" y="68" text-anchor="end" class="sans" font-size="13" fill="#94A3B8">Live orbital map of shipped repos</text>
+
+    <!-- Central Ambient Aura -->
+    <ellipse cx="640" cy="344" rx="260" ry="200" fill="url(#coreAura)" filter="url(#auraBlur)">
+      <animate attributeName="rx" values="240;280;240" dur="10s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- Orbital Field Rings -->
+    <g class="ringCW" fill="none">
+      <circle cx="640" cy="344" r="168" stroke="#A78BFA" stroke-opacity="0.22" stroke-dasharray="6 10" stroke-width="1.2"/>
+      <ellipse cx="640" cy="344" rx="224" ry="86" stroke="#5EEAD4" stroke-opacity="0.20" transform="rotate(-26 640 344)" stroke-width="1"/>
+      <circle cx="808" cy="344" r="3.8" fill="#5EEAD4" filter="url(#glow)"/>
+    </g>
+    <g class="ringCCW" fill="none">
+      <circle cx="640" cy="344" r="138" stroke="#5EEAD4" stroke-opacity="0.26" stroke-dasharray="14 8" stroke-width="1.2"/>
+      <ellipse cx="640" cy="344" rx="224" ry="86" stroke="#A78BFA" stroke-opacity="0.18" transform="rotate(26 640 344)" stroke-width="1"/>
+      <circle cx="502" cy="344" r="3.8" fill="#C4B5FD" filter="url(#glow)"/>
+    </g>
+
+    <!-- Curved Glass Conduits (Left 4 + Right 4) -->
+    <g fill="none" stroke-width="1.5">
+      <path id="pL1" d="M366 155 C 446 155, 484 220, 542 268" stroke="url(#conduitL)"/>
+      <path id="pL2" d="M366 279 C 442 279, 476 306, 526 324" stroke="url(#conduitL)"/>
+      <path id="pL3" d="M366 403 C 442 403, 476 382, 526 364" stroke="url(#conduitL)"/>
+      <path id="pL4" d="M366 527 C 446 527, 484 468, 542 420" stroke="url(#conduitL)"/>
+
+      <path id="pR1" d="M914 155 C 834 155, 796 220, 738 268" stroke="url(#conduitR)"/>
+      <path id="pR2" d="M914 279 C 838 279, 804 306, 754 324" stroke="url(#conduitR)"/>
+      <path id="pR3" d="M914 403 C 838 403, 804 382, 754 364" stroke="url(#conduitR)"/>
+      <path id="pR4" d="M914 527 C 834 527, 796 468, 738 420" stroke="url(#conduitR)"/>
+    </g>
+
+    <!-- Traveling Liquid Energy Packets along all 8 conduits -->
+    <circle r="3.4" fill="#5EEAD4" filter="url(#glow)"><animateMotion dur="3.6s" repeatCount="indefinite"><mpath href="#pL1"/></animateMotion></circle>
+    <circle r="3.4" fill="#C4B5FD" filter="url(#glow)"><animateMotion dur="3.1s" begin="0.7s" repeatCount="indefinite"><mpath href="#pL2"/></animateMotion></circle>
+    <circle r="3.4" fill="#5EEAD4" filter="url(#glow)"><animateMotion dur="3.4s" begin="1.4s" repeatCount="indefinite"><mpath href="#pL3"/></animateMotion></circle>
+    <circle r="3.4" fill="#7DD3FC" filter="url(#glow)"><animateMotion dur="3.9s" begin="0.3s" repeatCount="indefinite"><mpath href="#pL4"/></animateMotion></circle>
+
+    <circle r="3.4" fill="#C4B5FD" filter="url(#glow)"><animateMotion dur="3.7s" begin="0.5s" repeatCount="indefinite"><mpath href="#pR1"/></animateMotion></circle>
+    <circle r="3.4" fill="#5EEAD4" filter="url(#glow)"><animateMotion dur="3.2s" begin="1.2s" repeatCount="indefinite"><mpath href="#pR2"/></animateMotion></circle>
+    <circle r="3.4" fill="#FB7185" filter="url(#glow)"><animateMotion dur="3.5s" begin="0.9s" repeatCount="indefinite"><mpath href="#pR3"/></animateMotion></circle>
+    <circle r="3.4" fill="#60A5FA" filter="url(#glow)"><animateMotion dur="4.0s" begin="1.8s" repeatCount="indefinite"><mpath href="#pR4"/></animateMotion></circle>
+
+    <!-- Left 4 Frosted Project Nodes -->
+    <g transform="translate(48, 112)">
+      <rect width="318" height="86" rx="16" fill="url(#cardGlass)" stroke="url(#rim)" stroke-width="1"/>
+      <path d="M18 1 H300" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="20" y="26" class="mono" font-size="10" font-weight="600" letter-spacing="1.6" fill="#5EEAD4">01. LOCAL-FIRST PWA</text>
+      <text x="20" y="51" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Study Arc 2027</text>
+      <text x="20" y="71" class="mono" font-size="9.5" letter-spacing="1.2" fill="#94A3B8">OFFLINE STUDY · FOCUS · LOFI</text>
+    </g>
+
+    <g transform="translate(48, 236)">
+      <rect width="318" height="86" rx="16" fill="url(#cardGlass)" stroke="url(#rim)" stroke-width="1"/>
+      <path d="M18 1 H300" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="20" y="26" class="mono" font-size="10" font-weight="600" letter-spacing="1.6" fill="#C4B5FD">02. NORTH STAR PLANNER</text>
+      <text x="20" y="51" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">MEXT Info Guide</text>
+      <text x="20" y="71" class="mono" font-size="9.5" letter-spacing="1.2" fill="#94A3B8">SCHOLARSHIP · UTOKYO CS</text>
+    </g>
+
+    <g transform="translate(48, 360)">
+      <rect width="318" height="86" rx="16" fill="url(#cardGlass)" stroke="url(#rim)" stroke-width="1"/>
+      <path d="M18 1 H300" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="20" y="26" class="mono" font-size="10" font-weight="600" letter-spacing="1.6" fill="#818CF8">03. 3D GAME SYSTEMS</text>
+      <text x="20" y="51" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Willed Chess</text>
+      <text x="20" y="71" class="mono" font-size="9.5" letter-spacing="1.2" fill="#94A3B8">THREE.JS · AGENCY · AI</text>
+    </g>
+
+    <g transform="translate(48, 484)">
+      <rect width="318" height="86" rx="16" fill="url(#cardGlass)" stroke="url(#rim)" stroke-width="1"/>
+      <path d="M18 1 H300" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="20" y="26" class="mono" font-size="10" font-weight="600" letter-spacing="1.6" fill="#38BDF8">04. DATA RELIABILITY</text>
+      <text x="20" y="51" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">AI-Nexus Radar</text>
+      <text x="20" y="71" class="mono" font-size="9.5" letter-spacing="1.2" fill="#94A3B8">EXTRACTION · REPAIR LOOPS</text>
+    </g>
+
+    <!-- Right 4 Frosted Project Nodes -->
+    <g transform="translate(914, 112)">
+      <rect width="318" height="86" rx="16" fill="url(#cardGlass)" stroke="url(#rim)" stroke-width="1"/>
+      <path d="M18 1 H300" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="20" y="26" class="mono" font-size="10" font-weight="600" letter-spacing="1.6" fill="#2DD4BF">05. INPUT ENGINEERING</text>
+      <text x="20" y="51" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Mouse Pulse</text>
+      <text x="20" y="71" class="mono" font-size="9.5" letter-spacing="1.2" fill="#94A3B8">POLLING · LATENCY · CPI/DPI</text>
+    </g>
+
+    <g transform="translate(914, 236)">
+      <rect width="318" height="86" rx="16" fill="url(#cardGlass)" stroke="url(#rim)" stroke-width="1"/>
+      <path d="M18 1 H300" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="20" y="26" class="mono" font-size="10" font-weight="600" letter-spacing="1.6" fill="#A78BFA">06. CREATIVE AI</text>
+      <text x="20" y="51" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">SlideForge AI</text>
+      <text x="20" y="71" class="mono" font-size="9.5" letter-spacing="1.2" fill="#94A3B8">STRUCTURE · SLIDE PLANNING</text>
+    </g>
+
+    <g transform="translate(914, 360)">
+      <rect width="318" height="86" rx="16" fill="url(#cardGlass)" stroke="url(#rim)" stroke-width="1"/>
+      <path d="M18 1 H300" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="20" y="26" class="mono" font-size="10" font-weight="600" letter-spacing="1.6" fill="#FB7185">07. PROCEDURAL GRAPHICS</text>
+      <text x="20" y="51" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Sharingan Terminal</text>
+      <text x="20" y="71" class="mono" font-size="9.5" letter-spacing="1.2" fill="#94A3B8">PYTHON · ANSI TRUE-COLOUR</text>
+    </g>
+
+    <g transform="translate(914, 484)">
+      <rect width="318" height="86" rx="16" fill="url(#cardGlass)" stroke="url(#rim)" stroke-width="1"/>
+      <path d="M18 1 H300" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="20" y="26" class="mono" font-size="10" font-weight="600" letter-spacing="1.6" fill="#60A5FA">08. AGENTS &amp; LINUX LAB</text>
+      <text x="20" y="51" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">NeonFlux &amp; XFCE Suite</text>
+      <text x="20" y="71" class="mono" font-size="9.5" letter-spacing="1.2" fill="#94A3B8">AI CREATOR · TERMUX X11 · QML</text>
+    </g>
+
+    <!-- Central Crystal Core -->
+    <circle cx="640" cy="344" r="112" fill="url(#coreLens)" stroke="url(#rim)" stroke-width="1.5"/>
+    <circle cx="640" cy="344" r="96" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-dasharray="2 7"/>
+    <!-- Specular crescent glass reflection -->
+    <path d="M562 294 A96 96 0 0 1 702 266" fill="none" stroke="#FFFFFF" stroke-opacity="0.40" stroke-width="2" stroke-linecap="round"/>
+
+    <g text-anchor="middle">
+      <text x="640" y="314" class="mono" font-size="10.5" font-weight="600" letter-spacing="2.4" fill="#94A3B8">THE BUILDER</text>
+      <text x="640" y="352" class="sans" font-size="27" font-weight="800" letter-spacing="-0.8" fill="#F8FAFC">BHUVAN0X</text>
+      <text x="640" y="378" class="mono" font-size="10" letter-spacing="1.8" fill="#CBD5E1">STUDENT DEVELOPER</text>
+      <text x="640" y="400" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.6" fill="#5EEAD4">AI · LOCAL-FIRST · 3D</text>
+    </g>
+
+    <!-- Bottom Caption Bar -->
+    <text x="48" y="618" class="mono" font-size="10.5" letter-spacing="2" fill="#94A3B8">NOT RANDOM REPOSITORIES.</text>
+    <text x="1232" y="618" text-anchor="end" class="mono" font-size="10.5" letter-spacing="2" fill="#CBD5E1">EIGHT WAYS TO EXPLORE A SYSTEM.</text>
+
+    <rect x="0.75" y="0.75" width="1278.5" height="638.5" rx="27.25" fill="none" stroke="url(#rim)" stroke-width="1.4"/>
   </g>
-  <g fill="#47D9E3">
-    <circle cx="548" cy="244" r="4"/><circle cx="540" cy="322" r="4"/><circle cx="548" cy="388" r="4"/>
-  </g>
-  <g fill="#A78BFA">
-    <circle cx="732" cy="244" r="4"/><circle cx="740" cy="322" r="4"/><circle cx="732" cy="388" r="4"/>
-  </g>
-
-  <!-- left cards -->
-  <g>
-    <rect x="56" y="112" width="314" height="94" rx="12" class="card"/>
-    <rect x="56" y="112" width="3" height="94" rx="1.5" fill="#A78BFA"/>
-    <text x="78" y="139" class="num">01 / DATA SYSTEMS</text>
-    <text x="78" y="166" class="cardTitle">AI-NEXUS RADAR</text>
-    <text x="78" y="188" class="cardMeta">EXTRACTION · RELIABILITY · REPAIR</text>
-
-    <rect x="56" y="267" width="314" height="94" rx="12" class="card"/>
-    <rect x="56" y="267" width="3" height="94" rx="1.5" fill="#43D9E6"/>
-    <text x="78" y="294" class="num">02 / GAME SYSTEMS</text>
-    <text x="78" y="321" class="cardTitle">WILLED CHESS</text>
-    <text x="78" y="343" class="cardMeta">AGENCY · PERSONALITY · STRATEGY</text>
-
-    <rect x="56" y="422" width="314" height="94" rx="12" class="card"/>
-    <rect x="56" y="422" width="3" height="94" rx="1.5" fill="#A78BFA"/>
-    <text x="78" y="449" class="num">03 / INPUT ENGINEERING</text>
-    <text x="78" y="476" class="cardTitle">MOUSE PULSE</text>
-    <text x="78" y="498" class="cardMeta">POINTER DATA · DIAGNOSTICS</text>
-  </g>
-
-  <!-- right cards -->
-  <g>
-    <rect x="910" y="112" width="314" height="94" rx="12" class="card"/>
-    <rect x="1221" y="112" width="3" height="94" rx="1.5" fill="#43D9E6"/>
-    <text x="932" y="139" class="num">04 / CREATIVE TOOLS</text>
-    <text x="932" y="166" class="cardTitle">SLIDEFORGE AI</text>
-    <text x="932" y="188" class="cardMeta">IDEATION · STRUCTURE · GENERATION</text>
-
-    <rect x="910" y="267" width="314" height="94" rx="12" class="card"/>
-    <rect x="1221" y="267" width="3" height="94" rx="1.5" fill="#A78BFA"/>
-    <text x="932" y="294" class="num">05 / PROCEDURAL ART</text>
-    <text x="932" y="321" class="cardTitle">SHARINGAN TERMINAL</text>
-    <text x="932" y="343" class="cardMeta">PYTHON · GEOMETRY · MOTION</text>
-
-    <rect x="910" y="422" width="314" height="94" rx="12" class="card"/>
-    <rect x="1221" y="422" width="3" height="94" rx="1.5" fill="#43D9E6"/>
-    <text x="932" y="449" class="num">06 / AUTONOMOUS SYSTEMS</text>
-    <text x="932" y="476" class="cardTitle">NEONFLUX</text>
-    <text x="932" y="498" class="cardMeta">AGENTS · DISCOVERY · AUTOMATION</text>
-  </g>
-
-  <!-- central core -->
-  <circle cx="640" cy="330" r="113" fill="#11152A" stroke="#A78BFA" stroke-opacity=".35" stroke-width="1.2"/>
-  <circle cx="640" cy="330" r="101" fill="none" stroke="url(#accent)" stroke-opacity=".58" stroke-width="1.5"/>
-  <circle cx="640" cy="330" r="87" fill="none" stroke="#95A4C4" stroke-opacity=".18" stroke-dasharray="2 6"/>
-  <circle cx="640" cy="330" r="75" fill="#141A32"/>
-  <circle cx="640" cy="330" r="75" fill="url(#coreGlow)"/>
-  <circle cx="640" cy="330" r="75" fill="none" stroke="#A9B7D4" stroke-opacity=".18"/>
-  <circle cx="640" cy="255" r="4" fill="#43D9E6" filter="url(#smallGlow)"/>
-  <circle cx="715" cy="330" r="4" fill="#A78BFA" filter="url(#smallGlow)"/>
-  <circle cx="640" cy="405" r="4" fill="#43D9E6" filter="url(#smallGlow)"/>
-  <circle cx="565" cy="330" r="4" fill="#A78BFA" filter="url(#smallGlow)"/>
-  <g text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif">
-    <text x="640" y="300" class="eyebrow" text-anchor="middle">THE BUILDER</text>
-    <text x="640" y="339" font-size="27" font-weight="800" letter-spacing="-1" fill="#F4F6FF">BHUVAN0X</text>
-    <text x="640" y="365" class="mono" text-anchor="middle">STUDENT / DEVELOPER</text>
-    <text x="640" y="385" font-size="9" font-weight="700" letter-spacing="1.8" fill="#49D9E4">AI · SOFTWARE · IMMERSION</text>
-  </g>
-
-  <text x="56" y="557" class="eyebrow">NOT SIX RANDOM REPOS.</text>
-  <text x="1224" y="557" text-anchor="end" class="eyebrow">SIX WAYS TO EXPLORE A SYSTEM.</text>
-  <rect x="1" y="1" width="1278" height="598" rx="21" fill="none" stroke="#A9B7D4" stroke-opacity=".18"/>
 </svg>

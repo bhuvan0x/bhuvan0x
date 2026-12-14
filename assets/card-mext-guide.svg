@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="236" viewBox="0 0 620 236" role="img" aria-labelledby="t d">
+  <title id="t">02. MEXT Info Guide — Japan Scholarship &amp; UTokyo Tracker</title>
+  <desc id="d">Animated liquid glass project card for MEXT-INFO-GUIDE featuring an animated orbital compass and rising horizon arc.</desc>
+  <defs>
+    <clipPath id="cf"><rect width="620" height="236" rx="22"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090B18"/>
+      <stop offset="55%" stop-color="#111229"/>
+      <stop offset="100%" stop-color="#140F27"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.38"/>
+      <stop offset="40%" stop-color="#C4B5FD" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="pane" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.24"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#EDE9FE" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.44"/>
+      <stop offset="100%" stop-color="#111229" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="b"><feGaussianBlur stdDeviation="24"/></filter>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif; }
+      .mono { font-family: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sh { animation: sw 7.6s ease-in-out 0.8s infinite; }
+      .orbSpin { transform-origin: 529px 104px; animation: spin 18s linear infinite; }
+      @keyframes sw { 0%{transform:translateX(-180px) skewX(-22deg);} 40%,100%{transform:translateX(760px) skewX(-22deg);} }
+      @keyframes spin { from{transform:rotate(0deg);} to{transform:rotate(360deg);} }
+    </style>
+  </defs>
+  <g clip-path="url(#cf)">
+    <rect width="620" height="236" fill="url(#bg)"/>
+    <ellipse cx="520" cy="112" rx="145" ry="110" fill="url(#orb)" filter="url(#b)">
+      <animate attributeName="cy" values="102;134;102" dur="11s" repeatCount="indefinite"/>
+    </ellipse>
+    <path d="M28 1 H592" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1.2" stroke-linecap="round"/>
+
+    <text x="30" y="42" class="mono" font-size="11" font-weight="600" letter-spacing="2" fill="#C4B5FD">02. LIVE WEB APP · NORTH STAR</text>
+    <text x="30" y="80" class="sans" font-size="25" font-weight="700" letter-spacing="-0.5" fill="#F8FAFC">MEXT Info Guide</text>
+    <text x="30" y="114" class="sans" font-size="14" fill="#CBD5E1">Responsive scholarship planner tracking MEXT</text>
+    <text x="30" y="136" class="sans" font-size="14" fill="#CBD5E1">milestones and UTokyo CS admission requirements.</text>
+
+    <line x1="30" y1="184" x2="436" y2="184" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="30" y="209" class="mono" font-size="11" letter-spacing="1.2" fill="#94A3B8">TYPESCRIPT · DASHBOARD · UTOKYO CS</text>
+    <text x="436" y="209" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#C4B5FD">Open ↗</text>
+
+    <!-- Right Animated Glass Emblem Bay -->
+    <rect x="462" y="26" width="134" height="184" rx="18" fill="url(#pane)" stroke="url(#rim)" stroke-width="1"/>
+    <!-- Rising Sun Orb + Minimal Torii Silhouette -->
+    <circle cx="529" cy="104" r="24" fill="#F472B6" fill-opacity="0.22" stroke="#F472B6" stroke-opacity="0.7" stroke-width="1.4">
+      <animate attributeName="r" values="22;26;22" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <g class="orbSpin" fill="none">
+      <circle cx="529" cy="104" r="42" stroke="#C4B5FD" stroke-opacity="0.35" stroke-dasharray="10 8" stroke-width="1.2"/>
+      <circle cx="571" cy="104" r="3.5" fill="#5EEAD4"/>
+    </g>
+    <!-- Clean Torii Geometry -->
+    <g stroke="#F8FAFC" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.88">
+      <path d="M501 118 Q529 112 557 118"/>
+      <line x1="506" y1="127" x2="552" y2="127"/>
+      <line x1="513" y1="118" x2="511" y2="152"/>
+      <line x1="545" y1="118" x2="547" y2="152"/>
+    </g>
+    <text x="529" y="182" text-anchor="middle" class="mono" font-size="10" letter-spacing="2" fill="#CBD5E1">TOKYO · JP</text>
+
+    <rect x="0" y="0" width="130" height="236" fill="url(#sheen)" class="sh"/>
+  </g>
+  <rect x="0.75" y="0.75" width="618.5" height="234.5" rx="21.25" fill="none" stroke="url(#rim)" stroke-width="1.2"/>
+</svg>

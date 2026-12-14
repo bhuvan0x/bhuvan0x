@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="82" viewBox="0 0 1280 82" role="img" aria-labelledby="sb-title sb-desc">
+  <title id="sb-title">02. Selected Builds</title>
+  <desc id="sb-desc">Liquid glass section header for Bhuvan's selected public repositories and interactive experiments.</desc>
+  <defs>
+    <clipPath id="sbFrame"><rect width="1280" height="82" rx="20"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B16"/>
+      <stop offset="60%" stop-color="#0D1326"/>
+      <stop offset="100%" stop-color="#101028"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#5EEAD4" stop-opacity="0.22"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif; }
+      .mono { font-family: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#sbFrame)">
+    <rect width="1280" height="82" fill="url(#bg)"/>
+    <path d="M26 1 H1254" stroke="#FFFFFF" stroke-opacity="0.30" stroke-width="1.1"/>
+    <text x="36" y="34" class="mono" font-size="11" font-weight="600" letter-spacing="2.4" fill="#5EEAD4">02. SELECTED BUILDS</text>
+    <text x="36" y="63" class="sans" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#F8FAFC">Experiments, offline tools, and interactive systems</text>
+    <text x="1244" y="48" text-anchor="end" class="mono" font-size="11.5" letter-spacing="1.8" fill="#94A3B8">CLICK ANY CARD TO OPEN REPO ↗</text>
+    <rect x="0.75" y="0.75" width="1278.5" height="80.5" rx="19.25" fill="none" stroke="url(#rim)" stroke-width="1.2"/>
+  </g>
+</svg>
