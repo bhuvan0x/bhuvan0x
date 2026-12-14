@@ -53,8 +53,8 @@
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif; }
       .mono { font-family: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-      .ringCW { transform-origin: 640px 344px; animation: spinCW 28s linear infinite; }
-      .ringCCW { transform-origin: 640px 344px; animation: spinCCW 20s linear infinite; }
+      .ringCW { transform-origin: 640px 341px; animation: spinCW 28s linear infinite; }
+      .ringCCW { transform-origin: 640px 341px; animation: spinCCW 20s linear infinite; }
       @keyframes spinCW { from{transform:rotate(0deg);} to{transform:rotate(360deg);} }
       @keyframes spinCCW { from{transform:rotate(360deg);} to{transform:rotate(0deg);} }
     </style>
@@ -73,34 +73,44 @@
     <text x="1232" y="44" text-anchor="end" class="mono" font-size="11" font-weight="600" letter-spacing="2.2" fill="#A78BFA">IDEAS → SYSTEMS</text>
     <text x="1232" y="68" text-anchor="end" class="sans" font-size="13" fill="#94A3B8">Live orbital map of shipped repos</text>
 
-    <!-- Central Ambient Aura -->
-    <ellipse cx="640" cy="344" rx="260" ry="200" fill="url(#coreAura)" filter="url(#auraBlur)">
+    <!-- Central Ambient Aura (exact card-stack midpoint: (112+570)/2 = 341) -->
+    <ellipse cx="640" cy="341" rx="260" ry="200" fill="url(#coreAura)" filter="url(#auraBlur)">
       <animate attributeName="rx" values="240;280;240" dur="10s" repeatCount="indefinite"/>
     </ellipse>
 
     <!-- Orbital Field Rings -->
     <g class="ringCW" fill="none">
-      <circle cx="640" cy="344" r="168" stroke="#A78BFA" stroke-opacity="0.22" stroke-dasharray="6 10" stroke-width="1.2"/>
-      <ellipse cx="640" cy="344" rx="224" ry="86" stroke="#5EEAD4" stroke-opacity="0.20" transform="rotate(-26 640 344)" stroke-width="1"/>
-      <circle cx="808" cy="344" r="3.8" fill="#5EEAD4" filter="url(#glow)"/>
+      <circle cx="640" cy="341" r="168" stroke="#A78BFA" stroke-opacity="0.22" stroke-dasharray="6 10" stroke-width="1.2"/>
+      <ellipse cx="640" cy="341" rx="224" ry="86" stroke="#5EEAD4" stroke-opacity="0.20" transform="rotate(-26 640 341)" stroke-width="1"/>
+      <circle cx="808" cy="341" r="3.8" fill="#5EEAD4" filter="url(#glow)"/>
     </g>
     <g class="ringCCW" fill="none">
-      <circle cx="640" cy="344" r="138" stroke="#5EEAD4" stroke-opacity="0.26" stroke-dasharray="14 8" stroke-width="1.2"/>
-      <ellipse cx="640" cy="344" rx="224" ry="86" stroke="#A78BFA" stroke-opacity="0.18" transform="rotate(26 640 344)" stroke-width="1"/>
-      <circle cx="502" cy="344" r="3.8" fill="#C4B5FD" filter="url(#glow)"/>
+      <circle cx="640" cy="341" r="138" stroke="#5EEAD4" stroke-opacity="0.26" stroke-dasharray="14 8" stroke-width="1.2"/>
+      <ellipse cx="640" cy="341" rx="224" ry="86" stroke="#A78BFA" stroke-opacity="0.18" transform="rotate(26 640 341)" stroke-width="1"/>
+      <circle cx="502" cy="341" r="3.8" fill="#C4B5FD" filter="url(#glow)"/>
     </g>
 
-    <!-- Curved Glass Conduits (Left 4 + Right 4) -->
+    <!-- Curved Glass Conduits snapped precisely to r=112 core rim at (640, 341) -->
     <g fill="none" stroke-width="1.5">
-      <path id="pL1" d="M366 155 C 446 155, 484 220, 542 268" stroke="url(#conduitL)"/>
-      <path id="pL2" d="M366 279 C 442 279, 476 306, 526 324" stroke="url(#conduitL)"/>
-      <path id="pL3" d="M366 403 C 442 403, 476 382, 526 364" stroke="url(#conduitL)"/>
-      <path id="pL4" d="M366 527 C 446 527, 484 468, 542 420" stroke="url(#conduitL)"/>
+      <path id="pL1" d="M366 155 C 452 155, 488 228, 551.7 272" stroke="url(#conduitL)"/>
+      <path id="pL2" d="M366 279 C 440 279, 474 306, 530.5 317.7" stroke="url(#conduitL)"/>
+      <path id="pL3" d="M366 403 C 440 403, 474 376, 530.5 364.3" stroke="url(#conduitL)"/>
+      <path id="pL4" d="M366 527 C 452 527, 488 454, 551.7 410" stroke="url(#conduitL)"/>
 
-      <path id="pR1" d="M914 155 C 834 155, 796 220, 738 268" stroke="url(#conduitR)"/>
-      <path id="pR2" d="M914 279 C 838 279, 804 306, 754 324" stroke="url(#conduitR)"/>
-      <path id="pR3" d="M914 403 C 838 403, 804 382, 754 364" stroke="url(#conduitR)"/>
-      <path id="pR4" d="M914 527 C 834 527, 796 468, 738 420" stroke="url(#conduitR)"/>
+      <path id="pR1" d="M914 155 C 828 155, 792 228, 728.3 272" stroke="url(#conduitR)"/>
+      <path id="pR2" d="M914 279 C 840 279, 806 306, 749.5 317.7" stroke="url(#conduitR)"/>
+      <path id="pR3" d="M914 403 C 840 403, 806 376, 749.5 364.3" stroke="url(#conduitR)"/>
+      <path id="pR4" d="M914 527 C 828 527, 792 454, 728.3 410" stroke="url(#conduitR)"/>
+    </g>
+
+    <!-- Terminal Anchor Pins at Card Edges & Crystal Core Rim -->
+    <g fill="#5EEAD4" fill-opacity="0.85">
+      <circle cx="366" cy="155" r="2.8"/><circle cx="366" cy="279" r="2.8"/><circle cx="366" cy="403" r="2.8"/><circle cx="366" cy="527" r="2.8"/>
+      <circle cx="551.7" cy="272" r="3"/><circle cx="530.5" cy="317.7" r="3"/><circle cx="530.5" cy="364.3" r="3"/><circle cx="551.7" cy="410" r="3"/>
+    </g>
+    <g fill="#C4B5FD" fill-opacity="0.85">
+      <circle cx="914" cy="155" r="2.8"/><circle cx="914" cy="279" r="2.8"/><circle cx="914" cy="403" r="2.8"/><circle cx="914" cy="527" r="2.8"/>
+      <circle cx="728.3" cy="272" r="3"/><circle cx="749.5" cy="317.7" r="3"/><circle cx="749.5" cy="364.3" r="3"/><circle cx="728.3" cy="410" r="3"/>
     </g>
 
     <!-- Traveling Liquid Energy Packets along all 8 conduits -->
@@ -180,17 +190,17 @@
       <text x="20" y="71" class="mono" font-size="9.5" letter-spacing="1.2" fill="#94A3B8">AI CREATOR · TERMUX X11 · QML</text>
     </g>
 
-    <!-- Central Crystal Core -->
-    <circle cx="640" cy="344" r="112" fill="url(#coreLens)" stroke="url(#rim)" stroke-width="1.5"/>
-    <circle cx="640" cy="344" r="96" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-dasharray="2 7"/>
+    <!-- Central Crystal Core (exact center: 640, 341) -->
+    <circle cx="640" cy="341" r="112" fill="url(#coreLens)" stroke="url(#rim)" stroke-width="1.5"/>
+    <circle cx="640" cy="341" r="96" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-dasharray="2 7"/>
     <!-- Specular crescent glass reflection -->
-    <path d="M562 294 A96 96 0 0 1 702 266" fill="none" stroke="#FFFFFF" stroke-opacity="0.40" stroke-width="2" stroke-linecap="round"/>
+    <path d="M562 291 A96 96 0 0 1 702 263" fill="none" stroke="#FFFFFF" stroke-opacity="0.40" stroke-width="2" stroke-linecap="round"/>
 
     <g text-anchor="middle">
-      <text x="640" y="314" class="mono" font-size="10.5" font-weight="600" letter-spacing="2.4" fill="#94A3B8">THE BUILDER</text>
-      <text x="640" y="352" class="sans" font-size="27" font-weight="800" letter-spacing="-0.8" fill="#F8FAFC">BHUVAN0X</text>
-      <text x="640" y="378" class="mono" font-size="10" letter-spacing="1.8" fill="#CBD5E1">STUDENT DEVELOPER</text>
-      <text x="640" y="400" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.6" fill="#5EEAD4">AI · LOCAL-FIRST · 3D</text>
+      <text x="640" y="309" class="mono" font-size="10.5" font-weight="600" letter-spacing="2.4" fill="#94A3B8">THE BUILDER</text>
+      <text x="640" y="346" class="sans" font-size="27" font-weight="800" letter-spacing="-0.8" fill="#F8FAFC">BHUVAN0X</text>
+      <text x="640" y="372" class="mono" font-size="10" letter-spacing="1.8" fill="#CBD5E1">STUDENT DEVELOPER</text>
+      <text x="640" y="394" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.6" fill="#5EEAD4">AI · LOCAL-FIRST · 3D</text>
     </g>
 
     <!-- Bottom Caption Bar -->

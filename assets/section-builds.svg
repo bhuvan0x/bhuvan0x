@@ -21,9 +21,9 @@
   <g clip-path="url(#sbFrame)">
     <rect width="1280" height="82" fill="url(#bg)"/>
     <path d="M26 1 H1254" stroke="#FFFFFF" stroke-opacity="0.30" stroke-width="1.1"/>
-    <text x="36" y="34" class="mono" font-size="11" font-weight="600" letter-spacing="2.4" fill="#5EEAD4">02. SELECTED BUILDS</text>
-    <text x="36" y="63" class="sans" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#F8FAFC">Experiments, offline tools, and interactive systems</text>
-    <text x="1244" y="48" text-anchor="end" class="mono" font-size="11.5" letter-spacing="1.8" fill="#94A3B8">CLICK ANY CARD TO OPEN REPO ↗</text>
+    <text x="36" y="31" class="mono" font-size="11" font-weight="600" letter-spacing="2.4" fill="#5EEAD4">02. SELECTED BUILDS</text>
+    <text x="36" y="60" class="sans" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#F8FAFC">Experiments, offline tools, and interactive systems</text>
+    <text x="1244" y="45" text-anchor="end" class="mono" font-size="11.5" letter-spacing="1.8" fill="#94A3B8">CLICK ANY CARD TO OPEN REPO ↗</text>
     <rect x="0.75" y="0.75" width="1278.5" height="80.5" rx="19.25" fill="none" stroke="url(#rim)" stroke-width="1.2"/>
   </g>
 </svg>

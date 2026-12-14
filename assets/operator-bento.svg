@@ -76,7 +76,7 @@
     </text>
 
     <line x1="58" y1="264" x2="744" y2="264" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
-    <text x="58" y="288" class="mono" font-size="11" letter-spacing="1.4" fill="#94A3B8">
+    <text x="58" y="286" class="mono" font-size="11" letter-spacing="1.4" fill="#94A3B8">
       LOCAL-FIRST ARCHITECTURES · OFFLINE TOOLS · ARM64 &amp; WEB SYSTEMS
     </text>
 
@@ -84,7 +84,7 @@
     <rect x="804" y="24" width="452" height="284" rx="20" fill="url(#glassCard)" stroke="url(#rimGrad)" stroke-width="1"/>
     <path d="M828 25 H1232" stroke="#FFFFFF" stroke-opacity="0.30" stroke-width="1" stroke-linecap="round"/>
 
-    <text x="836" y="62" class="mono" font-size="11.5" font-weight="600" letter-spacing="2.4" fill="#A78BFA">CURRENT COORDINATES</text>
+    <text x="836" y="64" class="mono" font-size="11.5" font-weight="600" letter-spacing="2.4" fill="#A78BFA">CURRENT COORDINATES</text>
 
     <!-- Row 1 -->
     <text x="836" y="96" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.8" fill="#64748B">FOCUS</text>
@@ -103,7 +103,7 @@
 
     <!-- Row 4 -->
     <text x="836" y="264" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.8" fill="#5EEAD4">NORTH STAR</text>
-    <text x="836" y="285" class="sans" font-size="15" font-weight="600" fill="#F1F5F9">Science &amp; Engineering in Japan (UTokyo)</text>
+    <text x="836" y="286" class="sans" font-size="15" font-weight="600" fill="#F1F5F9">Science &amp; Engineering in Japan (UTokyo)</text>
 
     <rect x="0.75" y="0.75" width="1278.5" height="330.5" rx="25.25" fill="none" stroke="url(#rimGrad)" stroke-width="1.2"/>
   </g>
